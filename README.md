@@ -46,4 +46,3 @@ Below are example screenshots produced by the demo runs. To display them here, s
 ### Demo 8: Monte Carlo & Summary
 ![Demo 8: Monte Carlo & Summary](images/demo8.png)
 
-If you'd like, I can add the actual image files into `images/` for you now — tell me if you want me to upload them into the repository.
